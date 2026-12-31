@@ -15,6 +15,13 @@ we build apps, games and films. sometimes they even work.
 
 **game deck:** [waifu jumper](https://waifu-jumper.vercel.app) · [pink slip race](https://pinkslip-race.vercel.app) · [market witness](https://market-witness.vercel.app)
 
+### skills, free to take
+
+the crew kept getting app translations wrong. so now there are two agent skills for that, for Claude Code, Codex and Cursor:
+
+- [**say-it-native**](https://github.com/Joestarsan/say-it-native) · translates your app with AI, then checks every string. in german, "follow" and "episodes" can both come out as "Folgen", and then people tap Folgen to see the Folgen
+- [**plural21**](https://github.com/Joestarsan/plural21) · finds app translations that say "1 file" to someone who has 21. Flutter, Xcode, i18next
+
 ### the crew
 
 <p>
