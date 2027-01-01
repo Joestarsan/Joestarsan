@@ -17,8 +17,9 @@ we build apps, games and films. sometimes they even work.
 
 ### skills, free to take
 
-the crew kept getting app translations wrong. so now there are two agent skills for that, for Claude Code, Codex and Cursor:
+the crew kept getting translations wrong. so now there are three agent skills for that, for Claude Code, Codex and Cursor:
 
+- [**only-the-words**](https://github.com/Joestarsan/only-the-words) · translates the text in a picture and leaves the rest alone. screenshots, banners, menus. ChatGPT translated a café menu for me and renamed the café
 - [**say-it-native**](https://github.com/Joestarsan/say-it-native) · translates your app with AI, then checks every string. in german, "follow" and "episodes" can both come out as "Folgen", and then people tap Folgen to see the Folgen
 - [**plural21**](https://github.com/Joestarsan/plural21) · finds app translations that say "1 file" to someone who has 21. Flutter, Xcode, i18next
 
