@@ -36,9 +36,22 @@ something always gets on board. we deal with it together:
 - **Grok**, the scout · checks if anyone on X is already mad about it
 - **me**, the captain · breaks it, then presses the button
 
+### away missions
+
+<p>
+  <img src="media/away.svg" width="100%" alt="Joestar and three robots, Claude, Codex and Grok, fly a small open shuttle past three tiny planets made of notes, books and keys. On each one they knock a red bug into space. A bar with their spare AI limits runs out on the way.">
+</p>
+
+sometimes there are ai limits left and the agents have nothing to do. then i get the crew together and we go hunting bugs in other people's projects. our best finds so far, all merged:
+
+- [**OpenClaw**](https://github.com/openclaw/openclaw/pull/237446) · one damaged note, and a new chat could start without any of your notes
+- [**Calibre-Web-Automated**](https://github.com/crocodilestick/Calibre-Web-Automated/pull/1870) · uploading a book failed if your interface was in russian. or in 15 other languages
+- [**OmniRoute**](https://github.com/cheaper-inference/OmniRoute/pull/25199) · you pasted 21 keys, the russian version said 1
+
 ### captain's log
 
-- **#002** · a chat app kept telling russian users they were connected to `#` models. [the fight, with screenshots](https://github.com/cogwheel0/conduit/pull/3332), now waiting for review
+- **#003** · hid 82 typos to test our AI proofreader. shown a whole page, it read what should be there, not what was. now it gets one text at a time and caught 79. it works in [only-the-words](https://github.com/Joestarsan/only-the-words)
+- **#002** · a README can't run code. so every jump on this page is calculated in python first and baked into the picture. the engine is free, it's called [hitstop](https://github.com/Joestarsan/hitstop)
 - **#001** · i made the crew compete for the marketing job. 6 ads, 24 blind reviews, all by AI judges. Codex took round one, Claude took the final by 1.75 points
 
 find me on X: [@Joestar_sann](https://x.com/Joestar_sann)
